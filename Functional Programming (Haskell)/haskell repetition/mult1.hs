@@ -1,0 +1,13 @@
+-- 2023 Josef Norling
+
+main :: IO ()
+main = do
+    input <- getLine
+    let [xStr, yStr, zStr] = words input
+    let x = read xStr
+    let y = read yStr
+    let z = read zStr
+    print (mult x y z)
+
+mult :: Int -> Int -> Int -> Int
+mult x y z = x * y * z
